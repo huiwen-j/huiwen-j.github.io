@@ -13,7 +13,7 @@ body_class: centered-layout
 ### UC Berkeley
 
 - IND ENG 250 Introduction to Production Planning and Logistics Models (MS and PhD), Instructor, Fall 2026, Fall 2025, Fall 2024
-  * [A collection of facinating student projects](https://sites.google.com/berkeley.edu/ieor-250-projects/home)
+  * [A collection of fascinating student projects](https://sites.google.com/berkeley.edu/ieor-250-projects/home)
   * **Featured Guest Lectures**
     - Prof. [Kamessi Zhao](https://kamessizhao.github.io/) (Stanford University), Fall 2025<br>
       “On the Supply of Autonomous Vehicles in Platforms.”
