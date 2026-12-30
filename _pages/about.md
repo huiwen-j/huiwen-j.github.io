@@ -16,6 +16,9 @@ I'm an Assistant Professor in the [Department of Industrial Engineering and Oper
 
 <div class="group-news-scroll" tabindex="0" role="region" aria-labelledby="group-news" aria-describedby="group-news-scroll-hint" markdown="1">
 
+December<br>2026
+: Our paper "[Bellman-Centric Learning: Near-Optimal Regret for Linear Bandits with Memory](https://arxiv.org/abs/2610.05659)" with [Jingyuan Liu](https://jingyuanliu6.github.io/) has been accepted by **ICLR 2027**.
+
 October<br>2026
 : I was invited to participate in the **Transforming Transportation** panel at UC Berkeley Engineering's Fall Dean's Society event. [Event photos](https://engineering.berkeley.edu/connect/give/deans-society/fall-2026-deans-society-transforming-transportation/).
 
