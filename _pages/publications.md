@@ -18,9 +18,6 @@ You can also find my publications on [my Google Scholar profile](https://scholar
 * [Learning for Irreversible Subset Expansion: Objective Degeneracy and Thompson Sampling under Information Dilution](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7496998)\
   [<u>Yifan Hong</u>](https://yfflood.github.io/){: .publication-author}, **Huiwen Jia**, Chen Wang
 
-* [Bellman-Centric Learning: Near-Optimal Regret for Linear Bandits with Memory](https://arxiv.org/abs/2610.05659)\
-  [<u>Jingyuan Liu</u>](https://jingyuanliu6.github.io/){: .publication-author}, **Huiwen Jia**
-
 * [Consideration Circuits: Depth Separation and Universality Beyond a Single Softmax](https://arxiv.org/abs/2610.04143)\
   <u>Junjie Xiao</u>, **Huiwen Jia**
 
@@ -34,6 +31,10 @@ You can also find my publications on [my Google Scholar profile](https://scholar
   <u>Jiho Park</u>, **Huiwen Jia**
 
 ### Publications
+* [Bellman-Centric Learning: Near-Optimal Regret for Linear Bandits with Memory](https://arxiv.org/abs/2610.05659)\
+  [<u>Jingyuan Liu</u>](https://jingyuanliu6.github.io/){: .publication-author}, **Huiwen Jia**\
+  *International Conference on Learning Representations (ICLR)*, 2027
+
 * [Decision-Dependent Distributionally Robust Optimization with Application to Dynamic Pricing](https://ieeexplore.ieee.org/document/11312514)\
   [Chengrui Qu](https://crqu.github.io/){: .publication-author}, **Huiwen Jia**, [Pengcheng You](https://sites.google.com/view/pengcheng-you){: .publication-author}\
   *IEEE Conference on Decision and Control (CDC)*, 2025
